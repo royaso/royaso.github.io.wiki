@@ -6,7 +6,7 @@ NEW YEAR RESOLUTIONS
 
 
 TODO
-1. md插入图片: ipic
+1. md插入图片: ipic.搞定.brew install mas
 2. 浏览器端更新后,命令行如何更新,比如说文件更在打开的状态
 好像w写入后等一会再:e!就会出现更新的内容了,重复刷新可以用@:
 3. 等下测试下在手机上更新的情况还有同步
