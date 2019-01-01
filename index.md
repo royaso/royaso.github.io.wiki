@@ -10,5 +10,4 @@
 
 
 today is a new year
-[today](today) is a new year
-[today](today) is a new year
+iiiitoday is a new year
