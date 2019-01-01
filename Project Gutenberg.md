@@ -1,6 +1,0 @@
-*bold*
-
-_italic_
-
-
-

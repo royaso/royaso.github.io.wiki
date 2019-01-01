@@ -15,3 +15,7 @@ iiiitoday is a new year
 iiiitoday is a new year
 iiiitoday is a new year
 iiiitoday is a new year
+# Generated Links
+        [](-) [[iiii]]
+        - [[index]]
+        - [[sdaf]]
