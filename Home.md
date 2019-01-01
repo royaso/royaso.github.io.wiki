@@ -7,3 +7,4 @@ NEW YEAR RESOLUTIONS
 
 TODO
 1. md插入图片: ipic
+2. 浏览器端更新后,命令行如何更新,比如说文件更在打开的状态
